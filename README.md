@@ -1,3 +1,4 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Q0L22COERE)
 # 🚀 Gene's App Lab
 
 Welcome to **Gene's App Lab**, the central launchpad for my tools, utilities, experiments, and full-sized applications.
